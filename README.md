@@ -29,8 +29,7 @@
 - **[AWS Three-Tier Docker App](https://github.com/Chitharanjank/aws-three-tier-architecture-project)** – Highly available Dockerized web app on AWS with ALB, Auto Scaling, Multi-AZ RDS, and an S3 → Lambda → SNS image-upload pipeline.
 - **[Terraform AWS 3-Tier Network](https://github.com/Chitharanjank/terraform-aws-3-tier-infrastructure)** – Terraform-provisioned VPC with public, app, and DB subnets across two AZs, NAT gateway, and route tables.
 - **[EBS Unused Volume Cleanup](https://github.com/Chitharanjank/aws-ebs-cleanup-lambda)** – Serverless cost-optimization Lambda that snapshots and safely deletes unattached EBS volumes, with dry-run mode and tag-based protection.
-- **[MongoDB Ansible Role](https://github.com/chitharanjan-devops/mongodb-ansible-role)** – Automates MongoDB replica set setup on Ubuntu and RHEL.
-- **[PostgreSQL & TimescaleDB Replication](https://github.com/chitharanjan-devops/postgresql-timescaledb-replication)** – Multi-node replication with Ansible automation.
+
 
 ## 📚 Notes
 
