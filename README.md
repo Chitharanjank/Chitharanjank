@@ -19,7 +19,7 @@
 ---
 
 ## 📌 Featured Projects
-- **[AWS S3 Lambda DynamoDB SNS Project](https://github.com/chitharanjan-devops/aws-s3-lambda-dynamodb-sns)** – Automates image upload metadata storage and email notifications.
+- **[AWS Three-Tier Docker App](https://github.com/Chitharanjank/aws-three-tier-architecture-project.git)** – Highly available Dockerized web app on AWS (Mumbai) with ALB, Auto Scaling, Multi-AZ RDS, and an S3 → Lambda → SNS image-upload pipeline.
 - **[MongoDB Ansible Role](https://github.com/chitharanjan-devops/mongodb-ansible-role)** – Automates MongoDB replicaset setup on Ubuntu & RHEL.
 - **[PostgreSQL & TimescaleDB Replication](https://github.com/chitharanjan-devops/postgresql-timescaledb-replication)** – Multi-node replication with Ansible automation.
 
