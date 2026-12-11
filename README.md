@@ -1,4 +1,4 @@
-# Hi there, I'm Chitharanjan 👋
+# Hi there, I'm Chitharanjan
 
 💻 **Associate DevOps Engineer** | AWS · Kubernetes · Terraform · Ansible · Docker  
 🎯 I build and automate cloud infrastructure: IaC, CI/CD, GitOps, and cost optimization on AWS.  
